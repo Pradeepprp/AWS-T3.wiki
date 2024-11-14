@@ -31,6 +31,7 @@ aws_subnet.private_subnet_az1_1
 aws_subnet.private_subnet_az1_2
 
 aws_subnet.private_subnet_az1_3
+
 aws_subnet.public_subnet_az2
 
 aws_vpn_gateway.vpn
@@ -56,6 +57,7 @@ aws_network_acl_association.private_subnet_az2_3_association
 aws_network_acl_association.private_subnet_az1_2_association
 
 aws_network_acl_association.private_subnet_az1_3_association
+
 aws_network_acl_association.public_subnet_az1_association
 
 aws_network_acl_association.public_subnet_az2_association
