@@ -1,4 +1,4 @@
-Welcome to the AWS-T3 wiki!
+Welcome to the AWS-T3 created by Pradeep under the guidance of Girish Sir!
 
 The below are the resources we are creating as of 14-11-2024
 
